@@ -1010,17 +1010,17 @@ public class WKanbanBoard extends KanbanBoard implements IFormController, EventL
 			value = new String("");
 
 		if (value instanceof String)
-			Env.setContext(Env.getCtx(),name, (String) value);
+			Env.setContext(Env.getCtx(), windowNo, name, (String) value);
 		else if (value instanceof Integer)
-			Env.setContext(Env.getCtx(), name,
+			Env.setContext(Env.getCtx(), windowNo, name,
 					((Integer) value).intValue());
 		else if (value instanceof Boolean)
-			Env.setContext(Env.getCtx(), name,
+			Env.setContext(Env.getCtx(), windowNo, name,
 					((Boolean) value).booleanValue());
 		else if (value instanceof Timestamp)
-			Env.setContext(Env.getCtx(), name, (Timestamp) value);
+			Env.setContext(Env.getCtx(), windowNo, name, (Timestamp) value);
 		else
-			Env.setContext(Env.getCtx(), name, value.toString());
+			Env.setContext(Env.getCtx(), windowNo, name, value.toString());
 	}
 	/**
 	 * Set Card Menupopup if there are card scope processes
